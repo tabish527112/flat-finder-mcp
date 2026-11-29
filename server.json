@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tabish527112/flat-finder-mcp",
+  "title": "Flat Finder — India Housing Society Intelligence",
+  "description": "Search, filter & compare 12,311+ Bengaluru & Gurugram housing societies by verified bedroom sizes, multi-portal prices, K-RERA & HRERA legal status, Core Khata, flood terrain, water zones, and CPCB air quality.",
+  "version": "0.3.0",
+  "websiteUrl": "https://tabkhan.fyi/flat-finder/",
+  "repository": {
+    "url": "https://github.com/tabish527112/flat-finder-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tabkhan.fyi/flat-finder/mcp"
+    }
+  ]
+}

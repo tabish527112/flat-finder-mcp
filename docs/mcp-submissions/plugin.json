@@ -1,0 +1,9 @@
+{
+  "name": "flat-finder-india",
+  "version": "0.3.0",
+  "description": "Search, compare, and audit 12,311+ Bengaluru & Gurugram housing societies by verified bedroom dimensions, multi-portal prices, K-RERA & HRERA legal status, Core Khata, flood terrain, water zones, and CPCB air quality.",
+  "homepage": "https://tabkhan.fyi/flat-finder/",
+  "repository": "https://github.com/tabish527112/flat-finder-mcp",
+  "license": "MIT",
+  "mcp": "./mcp.json"
+}
