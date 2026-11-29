@@ -1,5 +1,8 @@
 # Flat Finder MCP — India Housing Society Intelligence
 
+[![mcptry](https://mcptry.com/badge/io.github.tabish527112/flat-finder-mcp)](https://mcptry.com/servers/io.github.tabish527112/flat-finder-mcp)
+[![Flat Finder MCP connector](https://glama.ai/mcp/connectors/io.github.tabish527112/flat-finder-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tabish527112/flat-finder-mcp)
+
 **Zero-auth remote MCP server & interactive 3D map covering 12,311+ Bengaluru & Gurugram housing societies — with K-RERA / HRERA legal dossiers, verified floor-plan bedroom sizes, multi-portal prices, flood terrain, water zones, and CPCB air quality.**
 
 ![Flat Finder — Bengaluru & Gurugram 3D Housing Society Map](assets/og-preview.png)
