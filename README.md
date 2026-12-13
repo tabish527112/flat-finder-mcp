@@ -3,6 +3,8 @@
 [![mcptry](https://mcptry.com/badge/io.github.tabish527112/flat-finder-mcp)](https://mcptry.com/servers/io.github.tabish527112/flat-finder-mcp)
 [![Flat Finder MCP connector](https://glama.ai/mcp/connectors/io.github.tabish527112/flat-finder-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tabish527112/flat-finder-mcp)
 [![M8ven Score](https://m8ven.ai/badge/mcp/tabish527112-flat-finder-mcp-ws32ae?v=f6e0827f11f9db758887a1a18409fc84)](https://m8ven.ai/mcp/tabish527112-flat-finder-mcp-ws32ae?s=readme)
+[![Flat Finder — India Housing Society Intelligence — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-tabish527112-flat-finder-mcp?utm_source=badge)
+[![Flat Finder Mcp on AI Agents Listing](https://aiagentslisting.com/flat-finder-mcp/badge.svg?claim=5e01e2f918fdc7d83b31a1f72d32020f)](https://aiagentslisting.com/mcp/flat-finder-mcp)
 
 **Zero-auth remote MCP server & interactive 3D map covering 12,311+ Bengaluru & Gurugram housing societies — with K-RERA / HRERA legal dossiers, verified floor-plan bedroom sizes, multi-portal prices, flood terrain, water zones, and CPCB air quality.**
 
